@@ -1,0 +1,171 @@
+/* #colors */
+
+.bg-vert       { background-color: #0a7a3f; }
+.bg-vert-fonce { background-color: #03270f; }
+.bg-rouge      { background-color: #d3122e; }
+.bg-creme      { background-color: #f5f2e9; }
+
+.text-rouge { color: #d3122e; }
+.text-vert  { color: #0a7a3f; }
+
+
+/* #titles */
+
+.titre {
+  font-family: 'Anton', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+
+/* #red button */
+
+.btn-rouge {
+  background-color: #d3122e;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-rouge:hover {
+  background-color: #a00b21;
+  color: white;
+}
+
+
+/* #hero section */
+
+.hero {
+  background: linear-gradient(135deg, #0a7a3f, #03270f);
+}
+
+.stat {
+  background-color: rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  padding: 10px 0;
+}
+
+.carte-match {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+}
+
+
+/* #classement section */
+
+.notre-club td {
+  background-color: #fde8eb;
+}
+
+
+/* #billetterie section */
+
+.stade {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.terrain {
+  height: 180px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  background: repeating-linear-gradient(90deg, #178a47 0 30px, #1a964e 30px 60px);
+}
+
+/* stand */
+.btn-tribune {
+  background-color: #2fae66;
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+
+.btn-tribune:hover {
+  background-color: #3cc276;
+  color: white;
+}
+
+/* selected stand */
+.btn-check:checked + .btn-tribune {
+  background-color: #d3122e;
+  color: white;
+}
+
+/* full stand */
+.btn-check:disabled + .btn-tribune {
+  background-color: #55615a;
+  opacity: 1;
+}
+
+
+/* #joueurs section */
+
+.carte-joueur {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.carte-joueur:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.photo {
+  position: relative;
+  height: 200px;
+  background: linear-gradient(160deg, #0a7a3f, #03270f);
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.numero {
+  position: absolute;
+  top: 5px;
+  left: 15px;
+  font-family: 'Anton', sans-serif;
+  font-size: 48px;
+  color: white;
+}
+
+/* filter pills */
+.nav-pills .nav-link {
+  color: #03270f;
+  background-color: white;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #0a7a3f;
+}
+
+
+/* #actualites section */
+
+.carte-news {
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.news-image {
+  height: 180px;
+  color: white;
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* #footer section */
+
+.footer {
+  border-top: 6px solid #d3122e;
+}

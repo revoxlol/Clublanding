@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RS El Khadra - Site officiel</title>
+
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- font -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <!-- our css -->
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- #menu section -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-vert-fonce sticky-top">
+    <div class="container">
+      <a class="navbar-brand titre fs-3" href="#">
+        <i class="bi bi-shield-fill text-rouge"></i> RSK
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#classement">Classement</a></li>
+          <li class="nav-item"><a class="nav-link" href="#billetterie">Billetterie</a></li>
+          <li class="nav-item"><a class="nav-link" href="#joueurs">Joueurs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actualites">Actualités</a></li>
+          <li class="nav-item"><a class="btn btn-rouge rounded-pill px-4" href="#billetterie">Réserver</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- #hero section -->
+  <header class="hero text-white py-5">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-7">
+          <p class="text-uppercase fw-bold small opacity-75">Saison 2026 / 2027 · Ligue 1 Mobilis</p>
+          <h1 class="titre display-2">Rouge et Vert,<br>Fierté d'Alger</h1>
+          <p class="lead my-4 opacity-75">
+            Suivez l'équipe, réservez votre place et vivez chaque match au cœur du stade.
+          </p>
+          <a href="#billetterie" class="btn btn-rouge btn-lg rounded-pill px-4 me-2">Réserver ma place</a>
+          <a href="#classement" class="btn btn-outline-light btn-lg rounded-pill px-4">Classement</a>
+
+          <!-- stats -->
+          <div class="row text-center mt-5 g-2">
+            <div class="col-3"><div class="stat"><div class="titre fs-2">3e</div><small>Classement</small></div></div>
+            <div class="col-3"><div class="stat"><div class="titre fs-2">30</div><small>Points</small></div></div>
+            <div class="col-3"><div class="stat"><div class="titre fs-2">9</div><small>Victoires</small></div></div>
+            <div class="col-3"><div class="stat"><div class="titre fs-2">24</div><small>Buts</small></div></div>
+          </div>
+        </div>
+
+        <!-- next match -->
+        <div class="col-lg-5">
+          <div class="card carte-match text-white text-center p-4">
+            <p class="small text-uppercase fw-bold mb-4">
+              <i class="bi bi-circle-fill text-rouge"></i> Prochain match · Journée 15
+            </p>
+            <div class="d-flex justify-content-around align-items-center mb-4">
+              <div>
+                <i class="bi bi-shield-fill display-3 text-success"></i>
+                <div class="titre fs-4">RSK</div>
+              </div>
+              <span class="badge bg-white text-rouge titre fs-5 rounded-circle p-3">VS</span>
+              <div>
+                <i class="bi bi-shield-fill display-3 text-danger"></i>
+                <div class="titre fs-4">USMA</div>
+              </div>
+            </div>
+            <p class="mb-1"><i class="bi bi-calendar-event"></i> Samedi 24 octobre · 17h45</p>
+            <p class="opacity-75"><i class="bi bi-geo-alt"></i> Stade El Khadra</p>
+            <a href="#billetterie" class="btn btn-rouge rounded-pill w-100 mt-2">Réserver pour ce match</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+
+  <!-- #classement section -->
+  <section id="classement" class="py-5 bg-creme">
+    <div class="container py-4">
+      <p class="text-rouge text-uppercase fw-bold small mb-1">Ligue 1 Mobilis</p>
+      <h2 class="titre display-5 mb-2">Classement</h2>
+      <span class="badge text-bg-light border mb-4">Exemple : chiffres inventés</span>
+
+      <div class="card border-0 shadow-sm overflow-hidden">
+        <table class="table table-hover align-middle mb-0 text-center">
+          <thead class="table-light">
+            <tr>
+              <th>#</th>
+              <th class="text-start">Club</th>
+              <th>J</th>
+              <th>G</th>
+              <th>N</th>
+              <th>P</th>
+              <th>Pts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge bg-warning text-dark">1</span></td>
+              <td class="text-start">MC Alger</td>
+              <td>14</td><td>10</td><td>2</td><td>2</td>
+              <td class="fw-bold">32</td>
+            </tr>
+            <tr>
+              <td><span class="badge bg-success">2</span></td>
+              <td class="text-start">CR Belouizdad</td>
+              <td>14</td><td>9</td><td>4</td><td>1</td>
+              <td class="fw-bold">31</td>
+            </tr>
+            <!-- our club -->
+            <tr class="notre-club">
+              <td><span class="badge bg-success">3</span></td>
+              <td class="text-start fw-bold">RS El Khadra <span class="badge bg-rouge">NOUS</span></td>
+              <td>14</td><td>9</td><td>3</td><td>2</td>
+              <td class="fw-bold">30</td>
+            </tr>
+            <tr>
+              <td><span class="badge bg-secondary">4</span></td>
+              <td class="text-start">JS Kabylie</td>
+              <td>14</td><td>8</td><td>4</td><td>2</td>
+              <td class="fw-bold">28</td>
+            </tr>
+            <tr>
+              <td><span class="badge bg-secondary">5</span></td>
+              <td class="text-start">USM Alger</td>
+              <td>14</td><td>7</td><td>5</td><td>2</td>
+              <td class="fw-bold">26</td>
+            </tr>
+            <tr>
+              <td><span class="badge bg-secondary">6</span></td>
+              <td class="text-start">ES Sétif</td>
+              <td>14</td><td>6</td><td>4</td><td>4</td>
+              <td class="fw-bold">22</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- #billetterie section -->
+  <section id="billetterie" class="py-5 bg-vert-fonce text-white">
+    <div class="container py-4">
+      <p class="text-uppercase fw-bold small mb-1 opacity-75">Billetterie</p>
+      <h2 class="titre display-5">Réservez votre place</h2>
+      <p class="opacity-75 mb-4">Cliquez sur une tribune. Le paiement se fait au guichet le jour du match.</p>
+
+      <div class="row g-4">
+
+        <!-- stadium map -->
+        <div class="col-lg-7">
+          <div class="stade p-3 rounded-4">
+
+            <!-- top row -->
+            <div class="row g-2 mb-2">
+              <div class="col-12">
+                <input type="radio" class="btn-check" name="tribune" id="t-pop">
+                <label class="btn btn-tribune w-100 py-3" for="t-pop">Tribune Populaire<br><small>500 DA</small></label>
+              </div>
+            </div>
+
+            <!-- middle row -->
+            <div class="row g-2 mb-2">
+              <div class="col-2">
+                <input type="radio" class="btn-check" name="tribune" id="t-nord" disabled>
+                <label class="btn btn-tribune w-100 h-100 d-flex align-items-center justify-content-center" for="t-nord">Nord<br><small>Complet</small></label>
+              </div>
+              <div class="col-8">
+                <div class="terrain rounded-3 d-flex align-items-center justify-content-center">
+                  <i class="bi bi-dribbble fs-1 opacity-50"></i>
+                </div>
+              </div>
+              <div class="col-2">
+                <input type="radio" class="btn-check" name="tribune" id="t-sud">
+                <label class="btn btn-tribune w-100 h-100 d-flex align-items-center justify-content-center" for="t-sud">Sud<br><small>300 DA</small></label>
+              </div>
+            </div>
+
+            <!-- bottom row -->
+            <div class="row g-2">
+              <div class="col-4">
+                <input type="radio" class="btn-check" name="tribune" id="t-off" checked>
+                <label class="btn btn-tribune w-100 py-3" for="t-off">Officielle<br><small>1500 DA</small></label>
+              </div>
+              <div class="col-4">
+                <input type="radio" class="btn-check" name="tribune" id="t-vip">
+                <label class="btn btn-tribune w-100 py-3" for="t-vip">VIP<br><small>3000 DA</small></label>
+              </div>
+              <div class="col-4">
+                <input type="radio" class="btn-check" name="tribune" id="t-off2">
+                <label class="btn btn-tribune w-100 py-3" for="t-off2">Officielle<br><small>1500 DA</small></label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- form -->
+        <div class="col-lg-5">
+          <div class="card p-4 rounded-4 border-0">
+            <h3 class="titre fs-3 mb-3">Vos informations</h3>
+
+            <label for="nom" class="form-label fw-bold small">Nom complet</label>
+            <input type="text" id="nom" class="form-control mb-3" placeholder="Ex. Amine Benali">
+
+            <label for="tel" class="form-label fw-bold small">Téléphone</label>
+            <input type="tel" id="tel" class="form-control mb-3" placeholder="05 55 12 34 56">
+
+            <label for="places" class="form-label fw-bold small">Nombre de places</label>
+            <input type="number" id="places" class="form-control mb-4" value="1" min="1" max="6">
+
+            <button type="button" class="btn btn-rouge btn-lg rounded-pill" data-bs-toggle="modal" data-bs-target="#confirmation">
+              Confirmer la réservation
+            </button>
+            <p class="small text-muted text-center mt-3 mb-0">Aucun paiement en ligne.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- confirmation popup -->
+  <div class="modal fade" id="confirmation" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 overflow-hidden">
+        <div class="modal-header bg-vert text-white border-0">
+          <h5 class="modal-title titre fs-3">Réservation confirmée</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center p-4">
+          <i class="bi bi-ticket-perforated display-1 text-success"></i>
+          <p class="mt-3 mb-1">Votre code de réservation :</p>
+          <p class="titre display-6 text-vert">RSK-4F8K2Q</p>
+          <p class="text-muted small mb-0">Présentez ce code au guichet avant le match.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- #joueurs section -->
+  <section id="joueurs" class="py-5 bg-creme">
+    <div class="container py-4">
+      <p class="text-rouge text-uppercase fw-bold small mb-1">Équipe première</p>
+      <h2 class="titre display-5 mb-4">Les joueurs</h2>
+
+      <ul class="nav nav-pills mb-4 gap-2">
+        <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#attaquants">Attaquants</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#milieux">Milieux</button></li>
+        <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#defenseurs">Défenseurs</button></li>
+      </ul>
+
+      <div class="tab-content">
+
+        <!-- attackers -->
+        <div class="tab-pane fade show active" id="attaquants">
+          <div class="row g-4">
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="card carte-joueur h-100">
+                <!-- photo -->
+                <div class="photo"><span class="numero">9</span><i class="bi bi-person-fill"></i></div>
+                <div class="card-body">
+                  <span class="badge bg-rouge mb-2">Attaquant</span>
+                  <h3 class="titre fs-5 mb-1">Zakaria Amrani</h3>
+                  <p class="small text-muted mb-0">28 ans · Algérie · 8 buts</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="card carte-joueur h-100">
+                <div class="photo"><span class="numero">7</span><i class="bi bi-person-fill"></i></div>
+                <div class="card-body">
+                  <span class="badge bg-rouge mb-2">Attaquant</span>
+                  <h3 class="titre fs-5 mb-1">Billel Haddad</h3>
+                  <p class="small text-muted mb-0">25 ans · Algérie · 4 buts</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="card carte-joueur h-100">
+                <div class="photo"><span class="numero">19</span><i class="bi bi-person-fill"></i></div>
+                <div class="card-body">
+                  <span class="badge bg-rouge mb-2">Attaquant</span>
+                  <h3 class="titre fs-5 mb-1">Moussa Diallo</h3>
+                  <p class="small text-muted mb-0">27 ans · Mali · 2 buts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- midfielders -->
+        <div class="tab-pane fade" id="milieux">
+          <div class="row g-4">
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="card carte-joueur h-100">
+                <div class="photo"><span class="numero">10</span><i class="bi bi-person-fill"></i></div>
+                <div class="card-body">
+                  <span class="badge bg-rouge mb-2">Milieu</span>
+                  <span class="badge bg-warning text-dark mb-2">Capitaine</span>
+                  <h3 class="titre fs-5 mb-1">Riyad Mansouri</h3>
+                  <p class="small text-muted mb-0">29 ans · Algérie · 6 buts</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="card carte-joueur h-100">
+                <div class="photo"><span class="numero">8</span><i class="bi bi-person-fill"></i></div>
+                <div class="card-body">
+                  <span class="badge bg-rouge mb-2">Milieu</span>
+                  <h3 class="titre fs-5 mb-1">Karim Taleb</h3>
+                  <p class="small text-muted mb-0">26 ans · Algérie · 2 buts</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- defenders -->
+        <div class="tab-pane fade" id="defenseurs">
+          <div class="row g-4">
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="card carte-joueur h-100">
+                <div class="photo"><span class="numero">4</span><i class="bi bi-person-fill"></i></div>
+                <div class="card-body">
+                  <span class="badge bg-rouge mb-2">Défenseur</span>
+                  <h3 class="titre fs-5 mb-1">Abdelkader Bouzid</h3>
+                  <p class="small text-muted mb-0">31 ans · Algérie · 2 buts</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 col-md-4 col-lg-3">
+              <div class="card carte-joueur h-100">
+                <div class="photo"><span class="numero">2</span><i class="bi bi-person-fill"></i></div>
+                <div class="card-body">
+                  <span class="badge bg-rouge mb-2">Défenseur</span>
+                  <h3 class="titre fs-5 mb-1">Mehdi Khelifa</h3>
+                  <p class="small text-muted mb-0">27 ans · Algérie · 1 but</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- #actualites section -->
+  <section id="actualites" class="py-5">
+    <div class="container py-4">
+      <p class="text-rouge text-uppercase fw-bold small mb-1">Le club en direct</p>
+      <h2 class="titre display-5 mb-4">Actualités</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card carte-news h-100">
+            <div class="news-image bg-vert"><i class="bi bi-arrow-left-right"></i></div>
+            <div class="card-body">
+              <span class="badge bg-success mb-2">Arrivée</span>
+              <h3 class="fs-5 fw-bold">Moussa Diallo signe jusqu'en 2028</h3>
+              <p class="text-muted small">L'attaquant malien rejoint le club pour renforcer l'attaque.</p>
+              <small class="text-muted">18 octobre 2026</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card carte-news h-100">
+            <div class="news-image bg-vert-fonce"><span class="titre">2 - 0</span></div>
+            <div class="card-body">
+              <span class="badge bg-dark mb-2">Match</span>
+              <h3 class="fs-5 fw-bold">Victoire face à l'ES Sétif</h3>
+              <p class="text-muted small">Doublé de Zakaria Amrani devant un stade plein.</p>
+              <small class="text-muted">17 octobre 2026</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card carte-news h-100">
+            <div class="news-image bg-rouge"><i class="bi bi-mortarboard-fill"></i></div>
+            <div class="card-body">
+              <span class="badge bg-rouge mb-2">Club</span>
+              <h3 class="fs-5 fw-bold">Ouverture de l'école de football</h3>
+              <p class="text-muted small">Les inscriptions U11 et U13 sont ouvertes.</p>
+              <small class="text-muted">9 octobre 2026</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- #footer section -->
+  <footer class="bg-vert-fonce text-white py-4 footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <span><i class="bi bi-shield-fill text-rouge"></i> © 2026 RS El Khadra · Stade El Khadra, Alger</span>
+      <div class="d-flex gap-3 fs-5">
+        <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

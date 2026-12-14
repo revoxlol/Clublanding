@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- These two lines make accents work and make the page fit on phones -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>RS El Khadra - Site officiel</title>
+
+  <!-- We link our CSS file here. All the design lives in style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== MENU ===================== -->
+  <header class="menu">
+    <p class="logo">RSK</p>
+    <nav>
+      <!-- Each link jumps to the section that has the same id -->
+      <a href="#classement">Classement</a>
+      <a href="#billetterie">Billetterie</a>
+      <a href="#joueurs">Joueurs</a>
+      <a href="#actualites">Actualités</a>
+    </nav>
+  </header>
+
+
+  <!-- ===================== HERO (big top banner) ===================== -->
+  <section class="hero">
+    <h1>Rouge et Vert,<br>Fierté d'Alger</h1>
+    <p>Suivez l'équipe, réservez votre place et vivez chaque match au stade.</p>
+
+    <div class="prochain-match">
+      <p class="petit-titre">Prochain match</p>
+      <p class="equipes">RSK <span class="vs">VS</span> USMA</p>
+      <p>Samedi 24 octobre · 17h45 · Stade El Khadra</p>
+    </div>
+
+    <a class="bouton" href="#billetterie">Réserver ma place</a>
+  </section>
+
+
+  <!-- ===================== CLASSEMENT (league table) ===================== -->
+  <section id="classement" class="section">
+    <h2>Classement</h2>
+    <p class="note">Exemple : ces chiffres sont inventés.</p>
+
+    <!-- A table is made of rows (tr). Each row has cells (th for titles, td for data) -->
+    <table>
+      <tr>
+        <th>#</th>
+        <th>Club</th>
+        <th>Joués</th>
+        <th>Points</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>MC Alger</td>
+        <td>14</td>
+        <td>32</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>CR Belouizdad</td>
+        <td>14</td>
+        <td>31</td>
+      </tr>
+      <!-- The class "notre-club" lets us color our club's row differently -->
+      <tr class="notre-club">
+        <td>3</td>
+        <td>RS El Khadra</td>
+        <td>14</td>
+        <td>30</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>JS Kabylie</td>
+        <td>14</td>
+        <td>28</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>USM Alger</td>
+        <td>14</td>
+        <td>26</td>
+      </tr>
+    </table>
+  </section>
+
+
+  <!-- ===================== BILLETTERIE (tickets) ===================== -->
+  <section id="billetterie" class="section section-verte">
+    <h2>Réservez votre place</h2>
+    <p>Choisissez une tribune. Le paiement se fait au guichet le jour du match.</p>
+
+    <!-- Each tribune is a simple box. Flexbox puts them side by side -->
+    <div class="tribunes">
+      <div class="tribune">
+        <h3>Virage Nord</h3>
+        <p>Derrière les buts</p>
+        <p class="prix">300 DA</p>
+      </div>
+      <div class="tribune">
+        <h3>Tribune Populaire</h3>
+        <p>Le long du terrain</p>
+        <p class="prix">500 DA</p>
+      </div>
+      <div class="tribune">
+        <h3>Tribune Officielle</h3>
+        <p>Couverte, au centre</p>
+        <p class="prix">1500 DA</p>
+      </div>
+      <div class="tribune">
+        <h3>Tribune VIP</h3>
+        <p>Meilleure vue</p>
+        <p class="prix">3000 DA</p>
+      </div>
+    </div>
+
+    <!-- A form. It does not send anything yet: that needs a server later -->
+    <form class="formulaire">
+      <label for="nom">Nom complet</label>
+      <input type="text" id="nom" placeholder="Ex. Amine Benali">
+
+      <label for="telephone">Téléphone</label>
+      <input type="tel" id="telephone" placeholder="05 55 12 34 56">
+
+      <label for="tribune">Tribune</label>
+      <select id="tribune">
+        <option>Virage Nord - 300 DA</option>
+        <option>Tribune Populaire - 500 DA</option>
+        <option>Tribune Officielle - 1500 DA</option>
+        <option>Tribune VIP - 3000 DA</option>
+      </select>
+
+      <label for="places">Nombre de places</label>
+      <input type="number" id="places" value="1" min="1" max="6">
+
+      <button type="submit" class="bouton">Réserver</button>
+    </form>
+  </section>
+
+
+  <!-- ===================== JOUEURS (player cards) ===================== -->
+  <section id="joueurs" class="section">
+    <h2>Les joueurs</h2>
+
+    <div class="cartes">
+      <!-- One player card. Copy this whole block to add a new player -->
+      <div class="carte-joueur">
+        <!-- Put a real photo here later: <img src="photos/benali.jpg" alt="Yacine Benali"> -->
+        <div class="photo">1</div>
+        <h3>Yacine Benali</h3>
+        <p>Gardien</p>
+        <p>Âge : 29 ans</p>
+      </div>
+
+      <div class="carte-joueur">
+        <div class="photo">4</div>
+        <h3>Abdelkader Bouzid</h3>
+        <p>Défenseur</p>
+        <p>Âge : 31 ans</p>
+      </div>
+
+      <div class="carte-joueur">
+        <div class="photo">10</div>
+        <h3>Riyad Mansouri</h3>
+        <p>Milieu · Capitaine</p>
+        <p>Âge : 29 ans</p>
+      </div>
+
+      <div class="carte-joueur">
+        <div class="photo">9</div>
+        <h3>Zakaria Amrani</h3>
+        <p>Attaquant</p>
+        <p>Âge : 28 ans</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== ACTUALITES (news) ===================== -->
+  <section id="actualites" class="section section-creme">
+    <h2>Actualités</h2>
+
+    <div class="cartes">
+      <article class="carte-news">
+        <p class="categorie">Transfert</p>
+        <h3>Moussa Diallo signe jusqu'en 2028</h3>
+        <p>L'attaquant malien rejoint le club pour renforcer l'attaque.</p>
+      </article>
+
+      <article class="carte-news">
+        <p class="categorie">Match</p>
+        <h3>Victoire 2-0 face à l'ES Sétif</h3>
+        <p>Doublé de Zakaria Amrani devant un stade plein.</p>
+      </article>
+
+      <article class="carte-news">
+        <p class="categorie">Club</p>
+        <h3>Ouverture de l'école de football</h3>
+        <p>Les inscriptions U11 et U13 sont ouvertes.</p>
+      </article>
+    </div>
+  </section>
+
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <p>© 2026 RS El Khadra · Stade El Khadra, Alger</p>
+  </footer>
+
+</body>
+</html>
